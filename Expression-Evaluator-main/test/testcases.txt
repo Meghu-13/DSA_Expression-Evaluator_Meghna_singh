@@ -1,0 +1,6 @@
+12 + 5 * 3            => 27
+(12 + 5) * 3           => 51
+(12 + 5) * 3 - 10 / 2  => 46
+10 / 0                 => Error: Division by zero
+((2+3)                 => Error: invalid expression
+5 + + 3                => Error: invalid expression
